@@ -1,0 +1,14 @@
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/bin/Debug/net8.0/SeedingDataProj
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/bin/Debug/net8.0/SeedingDataProj.deps.json
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/bin/Debug/net8.0/SeedingDataProj.runtimeconfig.json
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/bin/Debug/net8.0/SeedingDataProj.dll
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/bin/Debug/net8.0/SeedingDataProj.pdb
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/obj/Debug/net8.0/SeedingDataProj.GeneratedMSBuildEditorConfig.editorconfig
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/obj/Debug/net8.0/SeedingDataProj.AssemblyInfoInputs.cache
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/obj/Debug/net8.0/SeedingDataProj.AssemblyInfo.cs
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/obj/Debug/net8.0/SeedingDataProj.csproj.CoreCompileInputs.cache
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/obj/Debug/net8.0/SeedingDataProj.dll
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/obj/Debug/net8.0/refint/SeedingDataProj.dll
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/obj/Debug/net8.0/SeedingDataProj.pdb
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/obj/Debug/net8.0/SeedingDataProj.genruntimeconfig.cache
+/Users/munirudeenakanbi/Desktop/Projects/SeedingDataProj/SeedingDataProj/obj/Debug/net8.0/ref/SeedingDataProj.dll
